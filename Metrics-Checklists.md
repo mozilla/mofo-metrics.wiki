@@ -4,10 +4,10 @@ Welcome to the mofo-metrics wiki!
 
 To use these checklists, copy and paste them into github issues.
 
-### Project Kick-off Metrics Checklist
+### Metrics Checklist (Project Kick-off)
 
 ```
-### Project Kick-off Metrics Checklist
+### Metrics Checklist (Project Kick-off)
 
 - [ ] We **need** to be able to count/measure:
  * *Answer here*
@@ -34,5 +34,18 @@ To use these checklists, copy and paste them into github issues.
  * *We are planning to test...*
 ```
 
-### Pre-flight checklist
+### Metrics checklist (Pre-flight)
 
+```
+### Metrics checklist (Pre-flight)
+
+- [ ] All the requirements from the kickoff checklist have been implemented (include link to kickoff ticket)
+- [ ] Basic Goggle Analytics (GA) pageview tracking is present
+- [ ] GA is using the correct account ID for the domain where this project is hosted
+- [ ] GA pageview and event data is showing up in the realtime reports when tested in staging environment
+- [ ] If conversion goals are being tracked, these have been configured in GA
+- [ ] If required, custom GA events tracking is present
+- [ ] If required, Optimizely standard tag is present
+- [ ] If required, Optimizely conversion goals have been instrumented
+- [ ] If required, reporting is ready
+```
