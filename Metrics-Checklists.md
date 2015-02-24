@@ -4,10 +4,10 @@ Welcome to the mofo-metrics wiki!
 
 To use these checklists, copy and paste them into github issues.
 
-### Metrics Checklist (Project Kick-off)
+### Metrics Requirements Checklist (Project Kick-off)
 
 ```
-### Metrics Checklist (Project Kick-off)
+### Metrics Requirements Checklist (Project Kick-off)
 
 - [ ] We **need** to be able to count/measure:
  * *Answer here*
